@@ -25,12 +25,23 @@ From a problem or an idea, we build the software, website, or system it needs. W
 
 ## Our Products
 
-- **KichuKori** — a local helper marketplace platform.
-- **[MaxValid Cloud](https://www.maxvalid.cloud/)** — an AI-powered cold email outreach platform.
+- **Sprint Chat** — an AI-powered unified inbox for WhatsApp, Facebook Messenger, Instagram, and email, with AI agents, knowledge-base answers, human handoff, CRM, and campaigns.
+- **VoxRelay** — an AI call center platform with inbound and outbound AI voice agents, campaign dialing, live monitoring, and analytics.
+- **[MaxValid Cloud](https://www.maxvalid.cloud/)** — an AI-powered cold email outreach platform with email verification, personalized sequences, automated follow-ups, and a built-in meeting scheduler.
+- **KichuKori** — a local helper marketplace platform connecting customers with trusted nearby helpers for home services.
+- **Bandhan** — a volunteer and organization operations platform for events, tasks, attendance, committees, and donation campaigns.
+- **Management systems** — project management, inventory management, and other business management systems, ready to adapt to how a company actually works.
+- **Study Abroad Management System** — a WordPress plugin for running a study abroad agency.
+- **AI Content Generator** — a WordPress plugin that creates and schedules AI-generated articles.
 
 ## Technology
 
-TypeScript · Python · JavaScript · HTML · Shell
+- **Frontend:** Next.js · React · TypeScript · Tailwind CSS · shadcn/ui
+- **Backend:** NestJS · Fastify · Express · FastAPI · Node.js · Python
+- **Data:** PostgreSQL · MongoDB · Prisma · Redis · BullMQ · Qdrant
+- **AI:** OpenAI · Google Gemini · Anthropic Claude · DeepSeek · Groq · Ollama · ElevenLabs · RAG
+- **Integrations:** WhatsApp · Facebook Messenger · Instagram · Shopify · Twilio · SIP telephony · Google Calendar · SSLCommerz · WordPress
+- **DevOps:** Docker · GitHub Actions · Nginx · PM2 · Turborepo
 
 Our team includes AI developers and backend developers building large, high-value projects with AI working inside them.
 
