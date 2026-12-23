@@ -16,10 +16,12 @@ From a problem or an idea, we build the software, website, or system it needs. W
 
 ## What We Build
 
-- **Business systems & websites** — a problem or an idea, turned into a working business solution.
 - **AI integration** — AI built into the core of the product, not bolted on at the end.
 - **Agentic AI & AI assistants** — workflows that can decide, reply, and act inside your system.
-- **Automation** — repetitive business processes, handled by the system itself.
+- **AI chatbots** — intelligent chatbots and automation that help businesses make smarter decisions.
+- **SaaS & web applications** — from MVP to full product: CRM, dashboards, and enterprise tools built to scale.
+- **Mobile applications** — smooth, responsive Android and iOS apps, from idea to launch.
+- **UI/UX design** — clean, modern interfaces for complex systems, dashboards, and mobile apps.
 
 ## Our Products
 
