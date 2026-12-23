@@ -29,7 +29,7 @@ From a problem or an idea, we build the software, website, or system it needs. W
 - **VoxRelay** — an AI call center platform with inbound and outbound AI voice agents, campaign dialing, live monitoring, and analytics.
 - **[MaxValid Cloud](https://www.maxvalid.cloud/)** — an AI-powered cold email outreach platform with email verification, personalized sequences, automated follow-ups, and a built-in meeting scheduler.
 - **KichuKori** — a local helper marketplace platform connecting customers with trusted nearby helpers for home services.
-- **Bandhan** — a volunteer and organization operations platform for events, tasks, attendance, committees, and donation campaigns.
+- **Bandhan** — Blood donation management platform for a volunteering organization that runs events and manages donors and blood requests.
 - **Management systems** — project management, inventory management, and other business management systems, ready to adapt to how a company actually works.
 - **Study Abroad Management System** — a WordPress plugin for running a study abroad agency.
 - **AI Content Generator** — a WordPress plugin that creates and schedules AI-generated articles.
